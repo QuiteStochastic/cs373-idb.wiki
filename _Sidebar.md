@@ -1,1 +1,3 @@
-[Index](github.com/QuiteStochastic/cs373-idb/wiki/)
+* [Index](/)
+* [Models](/models)
+* * [Character](/models/character)
