@@ -2,7 +2,42 @@
 There are four primary models: character, organization, location, and event. There are one-to-one, one-to-many, and many-to-many relationships between these models. Each row in each model can be uniquely referenced by an integer ‘id’ primary key.
 
 ## <a name="Character"></a>Character Model
-The ‘Character’ model has a many-to-many relationship with every other primary model. Every character can visit many locations, affiliate with many organizations, and participate in many events. These many-to-many relationships are represented by the junction tables ‘Visitor’, ‘Membership’, and ‘Participant’ respectively. The ‘Character’ model further defines two one-to-one relationships with ‘Location’: location of birth and location of death. Attributes of a character include the id, first and last name, gender, religion, status, and description of the character.
+The ‘Character’ model has a many-to-many relationship with every other primary model. Every character can visit many locations, affiliate with many organizations, and participate in many events. These many-to-many relationships are represented by the junction tables ‘Visitor’, ‘Membership’, and ‘Participant’ respectively. The ‘Character’ model further defines two one-to-one relationships with ‘Location’: location of birth and location of death.
+Attributes of a character are:
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>char_id</td>
+    <td>The primary key of the character, used as an index by the API</td>
+  </tr>
+  <tr>
+    <td>char_firstname</td>
+    <td>The first name of the character</td>
+  </tr>
+  <tr>
+    <td>char_lastname</td>
+    <td>The last name of the character</td>
+  </tr>
+  <tr>
+    <td>char_gender</td>
+    <td>The gender of the character ("Male" or "Female")</td>
+  </tr>
+  <tr>
+    <td>char_religion</td>
+    <td>The religion the character is a member of</td>
+  </tr>
+  <tr>
+    <td>char_status</td>
+    <td>If the character is alive, dead, or is of unknown status.</td>
+  </tr>
+  <tr>
+    <td>char_description</td>
+    <td>A short blurb about the character describing who they are and what they've done.</td>
+  </tr>
+</table>
 
 ## <a name="Event"></a>Event Model
 
