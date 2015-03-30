@@ -1,3 +1,3 @@
 * [Index](/)
 * [Models](/models)
-* * [Character](/models/character)
+    * [Character](/models/character)
