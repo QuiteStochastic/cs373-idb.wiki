@@ -40,7 +40,8 @@ Organizations:
 	  ...
 	]
 
-Locations
+Locations:
+
 	GET
 	/api/locations
 	Response 200
@@ -60,7 +61,7 @@ Locations
 	...
 	]
 
-Events
+Events:
 
 	GET
 	/api/events
