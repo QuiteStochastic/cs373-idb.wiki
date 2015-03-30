@@ -4,11 +4,11 @@ There are four primary models: character, organization, location, and event. The
 ## <a name="Character"></a>Character Model
 The ‘Character’ model has a many-to-many relationship with every other primary model. Every character can visit many locations, affiliate with many organizations, and participate in many events. These many-to-many relationships are represented by the junction tables ‘Visitor’, ‘Membership’, and ‘Participant’ respectively. The ‘Character’ model further defines two one-to-one relationships with ‘Location’: location of birth and location of death. Attributes of a character include the id, first and last name, gender, religion, status, and description of the character.
 
-## Event
+## <a name="Event"></a>Event Model
 
-## Location
+## <a name="Location"></a>Location Model
 
-## Membership
+## <a name="Membership"></a>Membership Model
 
-## Organization
+## <a name="Organization"></a>Organization Model
 The ‘Organization’ model shares a many-to-many relationship with the ‘Event’ and ‘Character’ models. Any event can involve many organizations, and an organization can partake in many events. Furthermore, an organization can have many members, and a character can be affiliated with many organizations. The junction tables ‘Membership’ and ‘Party’ represent these many-to-many relationships. The ‘Organization’ model also has two foreign keys: one pointing to a location, indicating the organization’s base location, and one pointing to a character, indicating the organization’s leader. Attributes of an id, organization include the name, type, and description of the organization.
