@@ -6,3 +6,4 @@
     * [Membership](/QuiteStochastic/cs373-idb/wiki/models#Membership)
     * [Organization](/QuiteStochastic/cs373-idb/wiki/models#Organization)
 * [RESTful API](/QuiteStochastic/cs373-idb/wiki/api)
+* [Front-End](/QuiteStochastic/cs373-idb/wiki/frontend)
