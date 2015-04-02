@@ -5,7 +5,7 @@
     * [Location](/QuiteStochastic/cs373-idb/wiki/models#Location)
     * [Membership](/QuiteStochastic/cs373-idb/wiki/models#Membership)
     * [Organization](/QuiteStochastic/cs373-idb/wiki/models#Organization)
-* [Design](/QuiteStochastic/cs373-idb/wiki/api)
+* [Design](/QuiteStochastic/cs373-idb/wiki/Design)
 * [Front-End](/QuiteStochastic/cs373-idb/wiki/frontend)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
