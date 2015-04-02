@@ -94,3 +94,7 @@ Eventually, we will allow the API user to get each character, organization, loca
 This feature however is not yet implemented.
 
 Additionally, our API currently runs on Apiary, not off of our own server. The domain name to use is: http://private-e1914-valarmorghulis.apiary-mock.com. Eventually when we write up the API on our own server, this will be our own website that runs on Rackspace.
+
+# PostgreSQL db
+
+SQLAlchemy currently takes our Flask models and uses them to create tabled databases on the server. There are two databases created in FlaskApp.py: a test database and a main database. The test database is currently SQLite for timing reasons, but the main database is PostgreSQL. 
