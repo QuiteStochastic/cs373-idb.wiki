@@ -7,5 +7,6 @@
     * [Organization](/QuiteStochastic/cs373-idb/wiki/models#Organization)
 * [RESTful API](/QuiteStochastic/cs373-idb/wiki/api)
 * [Front-End](/QuiteStochastic/cs373-idb/wiki/frontend)
+* [PostgreSQL Database](/QuiteStochastic/cs373-idb/wiki/PostgreSQL-Database)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
