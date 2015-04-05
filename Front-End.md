@@ -17,7 +17,6 @@ Local .css and .js files:
         bubble.js
 	housedowning.css
 	tools.js
-
         app.js
         pulldata.js
         smoothscroll.js
