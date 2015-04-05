@@ -1,4 +1,3 @@
-# Models
 There are four primary models: character, organization, location, and event. There are one-to-one, one-to-many, and many-to-many relationships between these models. Each row in each model can be uniquely referenced by an integer ‘id’ primary key.
 
 ![Flask Model/Database UML](/QuiteStochastic/cs373-idb/wiki/model_uml.png)
