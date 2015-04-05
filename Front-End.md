@@ -4,9 +4,9 @@ The website template was created using HTML, CSS, and the Bootstrap framework. O
 
 ## <a name='Setup'></a>Setup	
 
-Currently imported css and js files via CDN:
+.css and .js files currently imported via CDN:
 
-	shift.css (codecademy font)
+	shift.css (Codecademy font)
 	boostrap.min.css
 	boostrap-theme.min.css
 	jquery.min.js
