@@ -45,6 +45,9 @@ Attributes of a character are:
   </tr>
 </table>
 
+## <a name="Episode"></a>Episode Model
+The ‘Episode‘ model shares a one-to-many relationship with the ‘Event‘ model. An episode can involve many events, but events are limited to a single episode. Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
+
 ## <a name="Event"></a>Event Model
 The ‘Event’ model has many-to-many relationships with the ‘Character’ and ‘Organization’ models as described above. It also has a foreign key ‘loc_id’, indicating where the event took place. Attributes of an event include the id, name, type, and description of the event.
 
@@ -56,6 +59,3 @@ TODO: Write me
 
 ## <a name="Organization"></a>Organization Model
 The ‘Organization’ model shares a many-to-many relationship with the ‘Event’ and ‘Character’ models. Any event can involve many organizations, and an organization can partake in many events. Furthermore, an organization can have many members, and a character can be affiliated with many organizations. The junction tables ‘Membership’ and ‘Party’ represent these many-to-many relationships. The ‘Organization’ model also has two foreign keys: one pointing to a location, indicating the organization’s base location, and one pointing to a character, indicating the organization’s leader. Attributes of an organization include the id, name, type, and description of the organization.
-
-## <a name="Episode"></a>Episode Model
-The ‘Episode‘ model shares a one-to-many relationship with the ‘Event‘ model. An episode can involve many events, but events are limited to a single episode. Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
