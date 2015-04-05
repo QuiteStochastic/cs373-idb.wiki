@@ -1,2 +1,1 @@
-# Tests
 The unit tests are designed to test the SQLAlchemy models. They create an instance of the model and return it and check for accuracy. The unit tests check that user webapp can add and retrieve instances of the model using various filters, and ensure that a retrieval of a non-existent value correctly returns the value “None.”
