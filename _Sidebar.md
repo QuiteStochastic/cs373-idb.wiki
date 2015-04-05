@@ -11,5 +11,8 @@
 * [API](/QuiteStochastic/cs373-idb/wiki/Design)
 * [Database](/QuiteStochastic/cs373-idb/wiki/Database)
 * [Front-End](/QuiteStochastic/cs373-idb/wiki/frontend)
+    * [Application Template](/QuiteStochastic/cs373-idb/wiki/frontend#ApplicationTemplate)
+    * [Setup](/QuiteStochastic/cs373-idb/wiki/frontend#Setup)
+    * [Template Inheritance](/QuiteStochastic/cs373-idb/wiki/frontend#TemplateInheritance)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
