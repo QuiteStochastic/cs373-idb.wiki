@@ -14,5 +14,6 @@
     * [Application Template](/QuiteStochastic/cs373-idb/wiki/frontend#ApplicationTemplate)
     * [Setup](/QuiteStochastic/cs373-idb/wiki/frontend#Setup)
     * [Template Inheritance](/QuiteStochastic/cs373-idb/wiki/frontend#TemplateInheritance)
+    * [Routing With Flask](/QuiteStochastic/cs373-idb/wiki/frontend#Routing)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
