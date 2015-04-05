@@ -1,4 +1,6 @@
 * [Index](/QuiteStochastic/cs373-idb/wiki/)
+    * [Use Cases](/QuiteStochastic/cs373-idb/wiki/#use-cases)
+    * [Group Members](/QuiteStochastic/cs373-idb/wiki/#members)
 * [Models](/QuiteStochastic/cs373-idb/wiki/models)
     * [Character](/QuiteStochastic/cs373-idb/wiki/models#Character)
     * [Event](/QuiteStochastic/cs373-idb/wiki/models#Event)
