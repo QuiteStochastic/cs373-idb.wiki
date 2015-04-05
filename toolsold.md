@@ -1,5 +1,3 @@
-# Tools Used
-
 ## <a name="ProjectDesign"></a>Project Design and Planning 
 <table><tr><td>Trello</td><td><a href="https://trello.com/b/GUfjBcIM/got-project">got-project</a></td></tr></table>
 
