@@ -1,5 +1,3 @@
-# API
-
 Currently, there are 4 API endpoints:
 
 Characters:
