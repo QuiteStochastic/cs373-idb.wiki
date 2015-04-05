@@ -3,6 +3,7 @@
     * [Group Members](/QuiteStochastic/cs373-idb/wiki/#members)
 * [Models](/QuiteStochastic/cs373-idb/wiki/models)
     * [Character](/QuiteStochastic/cs373-idb/wiki/models#Character)
+    * [Episode](/QuiteStochastic/cs373-idb/wiki/models#Episode)
     * [Event](/QuiteStochastic/cs373-idb/wiki/models#Event)
     * [Location](/QuiteStochastic/cs373-idb/wiki/models#Location)
     * [Membership](/QuiteStochastic/cs373-idb/wiki/models#Membership)
