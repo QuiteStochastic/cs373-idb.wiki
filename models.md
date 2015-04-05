@@ -24,6 +24,10 @@ Attributes of a character are:
     <td>The last name of the character</td>
   </tr>
   <tr>
+    <td>alias</td>
+    <td>Any aliases the character may have.</td>
+  </tr>
+  <tr>
     <td>char_gender</td>
     <td>The gender of the character ("Male" or "Female")</td>
   </tr>
