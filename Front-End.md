@@ -6,20 +6,20 @@ The website template was created using HTML, CSS, and the Bootstrap framework. O
 
 .css and .js files currently imported via CDN:
 
-boostrap.min.css
-bootstrap.min.js
-boostrap-theme.min.css
-jquery.min.js
-shift.css (Codecademy font)
+    boostrap.min.css
+    bootstrap.min.js
+    boostrap-theme.min.css
+    jquery.min.js
+    shift.css (Codecademy font)
 
 Local .css and .js files:
 
-bubble.css
-housedowning.css
-tools.css
-app.js
-pulldata.js
-smoothscroll.js
+    bubble.css
+    housedowning.css
+    tools.css
+    app.js
+    pulldata.js
+    smoothscroll.js
 
 The JavaScript files are imported at the bottom of layout.html so the page can load faster and to ensure that the DOM loads before any JavaScript action is executed.
 
