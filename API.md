@@ -15,7 +15,7 @@ For each of the endpoints which return a listing (those without an id after the 
 
 For the API endpoints which take an id argument, the data is returned as a JSON object representing the full set of data for the object. All one-to-many and many-to-many relationships are expanded in this instance.
 
-The initial version of the site ran off of a mock-up of the API on Apiary instead of the server the website was hosted on. The apiary mock up of the API is [here](http://private-e1914-valarmorghulis.apiary-mock.com).
+The initial version of the site ran off of a mock-up of the API on Apiary instead of the server the website was hosted on. The apiary mock up of the API can be accessed programmatically by sending requests to http://private-e1914-valarmorghulis.apiary-mock.com
 
 Future plans are to add arguments to the endpoints which provide listings to allow for querying based on any information stored in the pillar being listed. For instance, it would be possible to get a listing of all members of the Lannister organization who are male by visiting a URL like:
 
