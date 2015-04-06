@@ -1,8 +1,10 @@
 ## <a name="ProjectDesign"></a>Project Design and Planning 
-<table><tr><td>Trello</td><td><a href="https://trello.com/b/GUfjBcIM/got-project">got-project</a></td></tr></table>
+<table><tr><td>Trello</td><td><a href="https://trello.com/b/GUfjBcIM/got-project">got-project</a></td></tr><tr><td>Apiary</td><td><a href="https://app.apiary.io/valarmorghulis/editor">Valar Morghulis</td></tr></table>
 
 Trello is a flexible and visual way to manage and organize projects. A team was created with a Project board. Within the board, there are lists of roles with their corresponding tasks. The lists are: API, Pillars, Back-end, Front-end, UML Diagram, etc. Trello boards allowed the team to make group decisions with its voting feature. Each card may also be assigned to one or more organization member to alert them of their roles. Some offline meetings were decided on the Trello boards.
-		
+
+Apiary was used to mock-up our API before writing it for our application.
+
 ## <a name="Communication"></a>Communication
 <table><tr><td>Slack</td><td><a href="https://house-downing.slack.com">house-downing</a></td></tr></table> 
 		
