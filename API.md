@@ -1,6 +1,29 @@
-Currently, there are 4 API endpoints:
+Currently there are API endpoints for listing each of the models, as well as endpoints for getting individual elements from each model listing.
 
-Characters:
+* /api/characters
+* /api/characters/{id}
+* /api/episodes
+* /api/episodes/{id}
+* /api/events
+* /api/events/{id}
+* /api/locations
+* /api/locations/{id}
+* /api/organizations
+* /api/organizations/{id}
+
+For each of the endpoints which return a listing (those without an id after the endpoint), the server responds with a JSON array with JSON objects representing the models. The data in these objects is truncated to fields which are stored directly in the model itself.
+
+For the API endpoints which take an id argument, the data is returned as a JSON object representing the full set of data for the object. All one-to-many and many-to-many relationships are expanded in this instance.
+
+The initial version of the site ran off of a mock-up of the API on Apiary instead of the server the website was hosted on. The apiary mock up of the API is [here](http://private-e1914-valarmorghulis.apiary-mock.com).
+
+Future plans are to add arguments to the endpoints which provide listings to allow for querying based on any information stored in the pillar being listed. For instance, it would be possible to get a listing of all members of the Lannister organization who are male by visiting a URL like:
+
+    /api/characters?member_of='Lannister'&gender='Male'
+
+## <a name='Examples'></a>Examples
+
+### <a name='CharactersExamples'></a>Character Listing
 
 	GET
 	/api/characters
@@ -23,7 +46,7 @@ Characters:
 	 ...
 	]
 
-Organizations:
+### <a name='OrganizationExamples'></a>Organization Listing
 
 	GET
 	/api/organizations
@@ -38,7 +61,7 @@ Organizations:
 	  ...
 	]
 
-Locations:
+### <a name='LocationsExamples'></a>Location Listing
 
 	GET
 	/api/locations
@@ -59,7 +82,7 @@ Locations:
 	...
 	]
 
-Events:
+### <a name='EventsExample'></a>Event Listing
 
 	GET
 	/api/events
@@ -79,16 +102,3 @@ Events:
 	…
 	]
 
-Each endpoint returns a JSON list of JSON objects. The JSON objects in the list each represent one character, organization, location, or event respectively, and each object will have a number of fields. 
-
-Eventually, we will allow the API user to get each character, organization, location, or event individually, parameterized by the object’s ID. For example, a GET on /api/events/1 will return only the following JSON object:
-
-	{"event_id" : 1,
-	 “event_name" : "The Battle of Blackwater Bay",
-	 “event_type" : "Battle",
-	 "location_id" : 7,
-	 "event_description" : "....."}
-
-This feature however is not yet implemented.
-
-Additionally, our API currently runs on Apiary, not off of our own server. The domain name to use is: http://private-e1914-valarmorghulis.apiary-mock.com. Eventually when we write up the API on our own server, this will be our own website that runs on Rackspace.
