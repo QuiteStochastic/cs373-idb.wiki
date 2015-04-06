@@ -21,6 +21,12 @@ Future plans are to add arguments to the endpoints which provide listings to all
 
     /api/characters?member_of='Lannister'&gender='Male'
 
+## Difficulties
+
+Because we are aiming to provide an API that can be accessed by outside servers, the API endpoints needed to be marked in some way to allow for cross site requests. Flask does not natively support this, so an additional module was added to the project called Flask-Cors. Flask-Cors allows marking individual routing functions with a simple decorator which does exactly what we need.
+
+Unfortunately, there is a bug in the current Werkzeug module for python3. When using certain extensions Werkzeug would cause unrelated errors about missing modules that were not being used. For example, the first such error was that were were missing TKinter, which is a GUI platform based on GTK. The solution for this problem was to install another module, watchdog.
+
 ## <a name='Examples'></a>Examples
 
 ### <a name='CharactersExamples'></a>Character Listing
