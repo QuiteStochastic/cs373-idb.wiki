@@ -17,5 +17,8 @@
     * [Setup](/QuiteStochastic/cs373-idb/wiki/front-end#Setup)
     * [Template Inheritance](/QuiteStochastic/cs373-idb/wiki/front-end#TemplateInheritance)
     * [Routing With Flask](/QuiteStochastic/cs373-idb/wiki/front-end#Routing)
+    * [Grid View](/QuiteStochastic/cs373-idb/wiki/front-end#grid_view)
+    * [Table View](/QuiteStochastic/cs373-idb/wiki/front-end#table_view)
+    * [Toggle Views](/QuiteStochastic/cs373-idb/wiki/front-end#toggle_views)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
