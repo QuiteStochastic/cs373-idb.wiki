@@ -1,15 +1,3 @@
-## <a name='grid_view'></a>Grid View
-
-By default, the model pages display their underlying entries in a grid view. This minimalist view presents only an image and the entry's name underneath. It is meant to be a simple and more visual representation of the model. All of the images reside in a local directory and are fetched through an endpoint. 
-
-## <a name='table_view'></a>Table View
-
-In addition to the grid view, there is also a dynamic table view that places more emphasis on the data. The rows correspond to model entries while the columns correspond to certain attributes. Clicking on the header for any column sorts it and then rearranges the rows in the table accordingly. This sorting is accomplished through a jQuery plugin called <b>tablesorter</b>.
-
-## <a name='table_view'></a>Toggle Views
-
-Two buttons at the top-right of the page enable toggling between the two views.
-
 ## <a name='ApplicationTemplate'></a>Application Template
 	
 The website template was created using HTML, CSS, and the Bootstrap framework. On each page, there is a persistent navigation bar on the top of the page, along with large banners for the splash page and each of the pillars. Bootstrap’s convenient gridding system was used to aesthetically display the pillars and their items in rows of three circles. There is a breadcrumb on each page to display the user's progression up to the current page. The templates for each pillar are dynamically populated with JavaScript and display an image, attributes, description, and a link to the source of information. The About page displays the team members and their corresponding bio and stats. Beneath that are a list of the tools used in the development of the website.
@@ -45,3 +33,17 @@ The functions in ‘FlaskApp.py’ are responsible for generating and then servi
 The char_id is an integer that corresponds to a primary key in the active model and is used to correctly index into a JSON object obtained from an API GET request. Note that the JSON response begins indexing at 0 while char_id begins at 1. To adjust for this discrepancy, the char_id is decremented by one prior to any interaction with the JSON object. 
 
 Each model or pillar has its own template (e.g., ‘characters.html’) where entities are displayed in a grid layout. For the time being, outgoing links to individual character pages are hardcoded with the variable ‘id’. The resulting URL is dynamic (e.g., ‘characters/2’) and the elements on the subsequent page are populated based off of the integer argument ‘id’. The elements being populated are referenced via the DOM with the getElementById() method.
+
+## <a name='grid_view'></a>Grid View
+
+By default, the model pages display their underlying entries in a grid view. This minimalist view presents only an image and the entry's name underneath. It is meant to be a simple and more visual representation of the model. All of the images reside in a local directory and are fetched through an endpoint. 
+
+## <a name='table_view'></a>Table View
+
+In addition to the grid view, there is also a dynamic table view that places more emphasis on the data. The rows correspond to model entries while the columns correspond to attributes. JavaScript populates the table by setting the innerHTMLs for elements named according to id. 
+
+Clicking on the header for any column sorts it and then rearranges the rows in the table accordingly. This sorting is accomplished through a jQuery plugin called <em>tablesorter</em> that enables client-side table-sorting without having to refresh the page. Documentation for this plugin can be found <a href="http://tablesorter.com/docs/">here</a>.
+
+## <a name='table_view'></a>Toggle Views
+
+Two buttons at the top-right of the page enable toggling between the two views.
