@@ -4,7 +4,7 @@ By default, the model pages display their underlying entries in a grid view. Thi
 
 ## <a name='table_view'></a>Table View
 
-In addition to the grid view, there is also a dynamic table view which is more verbose and places more emphasis on the data. The rows correspond to model entries while the columns correspond to certain attributes. Clicking on the header for any column sorts it and then rearranges the rows in the table accordingly. This sorting is accomplished through a jQuery plugin called <b>tablesorter</b>.
+In addition to the grid view, there is also a dynamic table view that places more emphasis on the data. The rows correspond to model entries while the columns correspond to certain attributes. Clicking on the header for any column sorts it and then rearranges the rows in the table accordingly. This sorting is accomplished through a jQuery plugin called <b>tablesorter</b>.
 
 ## <a name='table_view'></a>Toggle Views
 
