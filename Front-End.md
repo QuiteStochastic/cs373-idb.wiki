@@ -44,6 +44,6 @@ In addition to the grid view, there is also a dynamic table view that places mor
 
 Clicking on the header for any column sorts it and then rearranges the rows in the table accordingly. This sorting is accomplished through a jQuery plugin called <em>tablesorter</em> that enables client-side table-sorting without having to refresh the page. Documentation for this plugin can be found <a href="http://tablesorter.com/docs/">here</a>.
 
-## <a name='table_view'></a>Toggle Views
+## <a name='toggle_views'></a>Toggle Views
 
 Two buttons at the top-right of the page enable toggling between the two views.
