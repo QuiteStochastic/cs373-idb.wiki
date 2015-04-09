@@ -1,6 +1,6 @@
 ## <a name='ApplicationTemplate'></a>Application Template
 	
-The website template was created using HTML, CSS, and the Bootstrap framework. On each page, there is a persistent navigation bar on the top of the page, along with large banners for the splash page and each of the pillars. Bootstrap’s convenient gridding system was used to aesthetically display the pillars and their items in rows of three circles. There is a breadcrumb on each page to display the user's progression up to the current page. The templates for each pillar are dynamically populated with JavaScript and display an image, attributes, description, and a link to the source of information. The About page displays the team members and their corresponding bio and stats. Beneath that are a list of the tools used in the development of the website.
+The website template was created using HTML, CSS, and the Bootstrap framework. On each page, there is a persistent navigation bar on the top of the page, along with large banners for the splash page and each of the pillars. Bootstrap’s convenient gridding system was used to aesthetically display the pillars and their items in rows of three circles. A button is placed on the top right of the items that allow for toggling between the more visual grid view and the more representative table view. There is a breadcrumb on each page to display the user's progression up to the current page. The templates for each pillar are dynamically populated with JavaScript and display an image, attributes, description, and a link to the source of information. The About page displays the team members and their corresponding bio and stats. Beneath that are a list of the tools used in the development of the website.
 
 ## <a name='Setup'></a>Setup	
 
@@ -14,12 +14,15 @@ The website template was created using HTML, CSS, and the Bootstrap framework. O
 
 Local .css and .js files:
 
-    bubble.css
     housedowning.css
     tools.css
     app.js
     pulldata.js
     smoothscroll.js
+    jquery-latest.js
+    jquery.tablesorter.js
+    toggle.js
+
 
 The JavaScript files are imported at the bottom of layout.html so the page can load faster and to ensure that the DOM loads before any JavaScript action is executed.
 
@@ -40,10 +43,10 @@ By default, the model pages display their underlying entries in a grid view. Thi
 
 ## <a name='table_view'></a>Table View
 
-In addition to the grid view, there is also a dynamic table view that places more emphasis on the data. The rows correspond to model entries while the columns correspond to attributes. JavaScript populates the table by setting the innerHTMLs for elements named according to id. 
+In addition to the grid view, there is also a dynamic table view that places more emphasis on the data. The rows correspond to model entries while the columns correspond to attributes. JavaScript populates the table by setting the innerHTMLs for elements named according to id. JavaScript is used to link each table row to their corresponding pages by grabbing the href link from the row upon clicking and launching it.
 
 Clicking on the header for any column sorts it and then rearranges the rows in the table accordingly. This sorting is accomplished through a jQuery plugin called <em>tablesorter</em> that enables client-side table-sorting without having to refresh the page. Documentation for this plugin can be found <a href="http://tablesorter.com/docs/">here</a>.
 
 ## <a name='toggle_views'></a>Toggle Views
 
-Two buttons at the top-right of the page enable toggling between the two views.
+Two buttons at the top-right of the page enable toggling between the two views. The toggling interaction is produced with some simple JavaScript that appends or removes a 'hide' class between the two views that uses CSS to remove the display of the class. 
