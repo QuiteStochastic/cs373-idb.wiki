@@ -267,7 +267,7 @@ Attributes of Membership are:
 </table>
 
 ## <a name="Organization"></a>Organization Model
-The ‘Organization’ model shares a many-to-many relationship with the ‘Event’ and ‘Character’ models. Any event can involve many organizations, and an organization can partake in many events. Furthermore, an organization can have many members, and a character can be affiliated with many organizations. The junction tables ‘Membership’ and ‘Party’ represent these many-to-many relationships. The ‘Organization’ model also has two foreign keys: one pointing to a location, indicating the organization’s base location, and one pointing to a character, indicating the organization’s leader.
+The ‘Organization’ model shares a many-to-many relationship with the ‘Event’ and ‘Character’ models. Any event can involve many organizations, and an organization can partake in many events. Furthermore, an organization can have many members, and a character can be affiliated with many organizations.
 
 <table>
   <tr>
@@ -275,6 +275,44 @@ The ‘Organization’ model shares a many-to-many relationship with the ‘Even
     <td>Type</td>
     <td>Description</td>
   </tr>
+  <tr>
+    <td>org_id</td>
+    <td>Integer</td>
+    <td>Primary Key</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>String</td>
+    <td>The name of the organization</td>
+  </tr>
+  <tr>
+    <td>org_type</td>
+    <td>String</td>
+    <td>The type of organization.</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>String</td>
+    <td>A short description of the organization.</td>
+  </tr>
+  <tr>
+    <td>location_id</td>
+    <td>Integer</td>
+    <td>Foreign Key for Location; the location that this organization is based out of.</td>
+  </tr>
+  <tr>
+    <td>location</td>
+    <td>Relationship: Location</td>
+    <td>A Flask relationship which resolves to the location object for location_id.</td>
+  </tr>
+  <tr>
+    <td>leader_id</td>
+    <td>Integer</td>
+    <td>Foreign Key for Character; represents the leader of the organization.</td>
+  </tr>
+  <tr>
+    <td>leader</td>
+    <td>Relationship: Character</td>
+    <td>A Flask relationship which resloves to the character object for character_id.</td>
+  </tr>
 </table>
-
-Attributes of an organization include the id, name, type, and description of the organization.
