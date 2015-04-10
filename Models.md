@@ -316,3 +316,7 @@ The ‘Organization’ model shares a many-to-many relationship with the ‘Even
     <td>A Flask relationship which resloves to the character object for character_id.</td>
   </tr>
 </table>
+
+## Junction Tables
+
+The junction tables are defined in Model.py as Flask tables. These tables participate in relationships between the main models.
