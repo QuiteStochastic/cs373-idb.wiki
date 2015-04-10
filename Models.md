@@ -66,17 +66,58 @@ The ‘Episode‘ model represents a single episode of the show. It shares a one
 Attributes of Episode are:
 
 <table>
+  <tr>
+    <td>Attribute</td>
+    <td>Description</td>
+  </tr>
 </table>
+
 Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
 
 ## <a name="Event"></a>Event Model
-The ‘Event’ model has many-to-many relationships with the ‘Character’ and ‘Organization’ models as described above. It also has a foreign key ‘loc_id’, indicating where the event took place. Attributes of an event include the id, name, type, and description of the event.
+The ‘Event’ model has many-to-many relationships with the ‘Character’ and ‘Organization’ models as described above. It also has a foreign key ‘loc_id’, indicating where the event took place. 
+
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Description</td>
+  </tr>
+</table>
+
+Attributes of an event include the id, name, type, and description of the event.
 
 ## <a name="Location"></a>Location Model
-The ‘Location’ model has a many-to-many relationship to the ‘Character’ model. It also has a one-to-one relationship to itself, where any location has a superior location. Attributes of a location include the id, name, location type, and description of the location.
+The ‘Location’ model has a many-to-many relationship to the ‘Character’ model. It also has a one-to-one relationship to itself, where any location has a superior location.
+
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Description</td>
+  </tr>
+</table>
+
+Attributes of a location include the id, name, location type, and description of the location.
 
 ## <a name="Membership"></a>Membership Model
-TODO: Write me
+The Membership model was originally going to be an auxillary junction table, but was modified to be a model when we started tracking information pertaining to a characters membership in an organization.
+
+Attributes of Membership are:
+
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Description</td>
+  </tr>
+</table>
 
 ## <a name="Organization"></a>Organization Model
-The ‘Organization’ model shares a many-to-many relationship with the ‘Event’ and ‘Character’ models. Any event can involve many organizations, and an organization can partake in many events. Furthermore, an organization can have many members, and a character can be affiliated with many organizations. The junction tables ‘Membership’ and ‘Party’ represent these many-to-many relationships. The ‘Organization’ model also has two foreign keys: one pointing to a location, indicating the organization’s base location, and one pointing to a character, indicating the organization’s leader. Attributes of an organization include the id, name, type, and description of the organization.
+The ‘Organization’ model shares a many-to-many relationship with the ‘Event’ and ‘Character’ models. Any event can involve many organizations, and an organization can partake in many events. Furthermore, an organization can have many members, and a character can be affiliated with many organizations. The junction tables ‘Membership’ and ‘Party’ represent these many-to-many relationships. The ‘Organization’ model also has two foreign keys: one pointing to a location, indicating the organization’s base location, and one pointing to a character, indicating the organization’s leader.
+
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Description</td>
+  </tr>
+</table>
+
+Attributes of an organization include the id, name, type, and description of the organization.
