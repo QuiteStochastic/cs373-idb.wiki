@@ -27,25 +27,47 @@ Attributes of a character are:
     <td>Any aliases the character may have.</td>
   </tr>
   <tr>
-    <td>char_gender</td>
+    <td>gender</td>
     <td>The gender of the character ("Male" or "Female")</td>
   </tr>
   <tr>
-    <td>char_religion</td>
+    <td>religion</td>
     <td>The religion the character is a member of</td>
   </tr>
   <tr>
-    <td>char_status</td>
+    <td>status</td>
     <td>If the character is alive, dead, or is of unknown status.</td>
   </tr>
   <tr>
-    <td>char_description</td>
+    <td>description</td>
     <td>A short blurb about the character describing who they are and what they've done.</td>
+  </tr>
+  <tr>
+    <td>birth_loc</td>
+    <td>The location id of the location the character was born at. UNUSED</td>
+  </tr>
+  <tr>
+    <td>death_loc</td>
+    <td>The location id of the location the character died at, if any. UNUSED</td>
+  </tr>
+  <tr>
+    <td>first_episode</td>
+    <td>The first episode the character appeared in. UNUSED</td>
+  </tr>
+  <tr>
+    <td>last_episode</td>
+    <td>The last episode the character appeared in. UNUSED</td>
   </tr>
 </table>
 
 ## <a name="Episode"></a>Episode Model
-The ‘Episode‘ model shares a one-to-many relationship with the ‘Event‘ model. An episode can involve many events, but events are limited to a single episode. Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
+The ‘Episode‘ model represents a single episode of the show. It shares a one-to-many relationship with the ‘Event‘ model. An episode can involve many events, but events are limited to a single episode.
+
+Attributes of Episode are:
+
+<table>
+</table>
+Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
 
 ## <a name="Event"></a>Event Model
 The ‘Event’ model has many-to-many relationships with the ‘Character’ and ‘Organization’ models as described above. It also has a foreign key ‘loc_id’, indicating where the event took place. Attributes of an event include the id, name, type, and description of the event.
