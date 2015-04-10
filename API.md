@@ -11,7 +11,7 @@ Currently there are API endpoints for listing each of the models, as well as end
 * /api/organizations
 * /api/organizations/{id}
 
-For each of the endpoints which return a listing (those without an id after the endpoint), the server responds with a JSON array with JSON objects representing the models. The data in these objects is truncated to fields which are stored directly in the model itself.
+For the endpoints that do not take an id as a further parameter, the server responds with a JSON array with JSON objects representing the models. The data in these objects is truncated to fields which are stored directly in the model itself.
 
 For the API endpoints which take an id argument, the data is returned as a JSON object representing the full set of data for the object. All one-to-many and many-to-many relationships are expanded in this instance.
 
