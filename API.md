@@ -27,6 +27,11 @@ Because we are aiming to provide an API that can be accessed by outside servers,
 
 Unfortunately, there is a bug in the current Werkzeug module for python3. When using certain extensions Werkzeug would cause unrelated errors about missing modules that were not being used. For example, the first such error was that were were missing TKinter, which is a GUI platform based on GTK. The solution for this problem was to install another module, watchdog.
 
+## Serialization
+
+Serialization is done in Models.py.  Most fields in the json objects are the same as columns in the database, and so it is an easy matter to access.  Each model has a serialize method some of which allow for a briefer version of the data, for use in relationship data.  More complex many to many relationships are serialized by calling the model's serialization method with brief=True.  
+
+
 ## <a name='Examples'></a>Examples
 
 ### <a name='CharactersExamples'></a>Character Listing
@@ -107,4 +112,3 @@ Unfortunately, there is a bug in the current Werkzeug module for python3. When u
 	"event_description" : "”},
 	…
 	]
-
