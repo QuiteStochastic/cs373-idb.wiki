@@ -119,11 +119,60 @@ The ‘Event’ model has many-to-many relationships with the ‘Character’ an
 <table>
   <tr>
     <td>Attribute</td>
+    <td>Type</td>
     <td>Description</td>
   </tr>
+  <tr>
+    <td>event_id</td>
+    <td>Integer</td>
+    <td>The primary key.</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>String</td>
+    <td>The name of the event.</td>
+  </tr>
+  <tr>
+    <td>event_type</td>
+    <td>String</td>
+    <td>The type of the event.</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>Type</td>
+    <td>A short description of what the event is.</td>
+  </tr>
+  <tr>
+    <td>location_id</td>
+    <td>Integer</td>
+    <td>The id of the location this event occured at.</td>
+  </tr>
+  <tr>
+    <td>location</td>
+    <td>Relationship: Location</td>
+    <td>A Flask relationship which links to the location object for this event.</td>
+  </tr>
+  <tr>
+    <td>episode_id</td>
+    <td>Integer</td>
+    <td>The id of the episode this event occured in.</td>
+  </tr>
+  <tr>
+    <td>episode</td>
+    <td>Relationship: Episode</td>
+    <td>A Flask relationship which links to the episode object for this event.</td>
+  </tr>
+  <tr>
+    <td>characters</td>
+    <td>Relationship : list [Character]</td>
+    <td>A Flask relationship which results in a list of Characters who participated in this event.</td>
+  </tr>
+  <tr>
+    <td>organizations</td>
+    <td>Relationship: list [Organization]</td>
+    <td>A Flask relationship which results in a list of Organizations which participated in this event.</td>
+  </tr>
 </table>
-
-Attributes of an event include the id, name, type, and description of the event.
 
 ## <a name="Location"></a>Location Model
 The ‘Location’ model has a many-to-many relationship to the ‘Character’ model. It also has a one-to-one relationship to itself, where any location has a superior location.
@@ -131,6 +180,7 @@ The ‘Location’ model has a many-to-many relationship to the ‘Character’ 
 <table>
   <tr>
     <td>Attribute</td>
+    <td>Type</td>
     <td>Description</td>
   </tr>
 </table>
@@ -145,6 +195,7 @@ Attributes of Membership are:
 <table>
   <tr>
     <td>Attribute</td>
+    <td>Type</td>
     <td>Description</td>
   </tr>
 </table>
@@ -155,6 +206,7 @@ The ‘Organization’ model shares a many-to-many relationship with the ‘Even
 <table>
   <tr>
     <td>Attribute</td>
+    <td>Type</td>
     <td>Description</td>
   </tr>
 </table>
