@@ -183,6 +183,41 @@ The ‘Location’ model has a many-to-many relationship to the ‘Character’ 
     <td>Type</td>
     <td>Description</td>
   </tr>
+  <tr>
+    <td>loc_id</td>
+    <td>Integer</td>
+    <td>Primary key</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>String</td>
+    <td>The name of the location.</td>
+  </tr>
+  <tr>
+    <td>loc_type</td>
+    <td>String</td>
+    <td>The type of location.</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>String</td>
+    <td>A short description of this location</td>
+  </tr>
+  <tr>
+    <td>superior_loc_id</td>
+    <td>Integer</td>
+    <td>The id of the location which contains this location.</td>
+  </tr>
+  <tr>
+    <td>superior_loc</td>
+    <td>Relationship: Location</td>
+    <td>A Flask relationship which results in the Location object corresponding to superior_loc_id</td>
+  </tr>
+  <tr>
+    <td>characters</td>
+    <td>Relationship: list [Character]</td>
+    <td>A list of characters who visited this location.</td>
+  </tr>
 </table>
 
 Attributes of a location include the id, name, location type, and description of the location.
