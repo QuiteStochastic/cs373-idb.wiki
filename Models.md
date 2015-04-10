@@ -70,6 +70,26 @@ Attributes of Episode are:
     <td>Attribute</td>
     <td>Description</td>
   </tr>
+  <tr>
+    <td>ep_id</td>
+    <td>The primary key of the episode table.</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>The name of the episode</td>
+  </tr>
+  <tr>
+    <td>season</td>
+    <td>The season number</td>
+  </tr>
+  <tr>
+    <td>episode number</td>
+    <td>The episode number inside the season.</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>A short summary of the episode.</td>
+  </tr>
 </table>
 
 Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
