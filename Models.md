@@ -111,8 +111,6 @@ Attributes of Episode are:
   </tr>
 </table>
 
-Attributes of an episode include the id, name, season, episode number within the season, and description of the episode.
-
 ## <a name="Event"></a>Event Model
 The ‘Event’ model has many-to-many relationships with the ‘Character’ and ‘Organization’ models as described above. It also has a foreign key ‘loc_id’, indicating where the event took place. 
 
@@ -220,8 +218,6 @@ The ‘Location’ model has a many-to-many relationship to the ‘Character’ 
   </tr>
 </table>
 
-Attributes of a location include the id, name, location type, and description of the location.
-
 ## <a name="Membership"></a>Membership Model
 The Membership model was originally going to be an auxillary junction table, but was modified to be a model when we started tracking information pertaining to a characters membership in an organization.
 
@@ -232,6 +228,41 @@ Attributes of Membership are:
     <td>Attribute</td>
     <td>Type</td>
     <td>Description</td>
+  </tr>
+  <tr>
+    <td>member_id</td>
+    <td>Integer</td>
+    <td>Primary Key</td>
+  </tr>
+  <tr>
+    <td>rank</td>
+    <td>String</td>
+    <td>The rank the character holds in this organization</td>
+  </tr>
+  <tr>
+    <td>Active</td>
+    <td>Boolean</td>
+    <td>If the membership is active as of the latest episode.</td>
+  </tr>
+  <tr>
+    <td>character_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to Character; the character in this membership.</td>
+  </tr>
+  <tr>
+    <td>character</td>
+    <td>Relationship: Character</td>
+    <td>A Flask relationship which resolves to the Character object for character_id</td>
+  </tr>
+  <tr>
+    <td>org_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to Organization; the organization for this membership.</td>
+  </tr>
+  <tr>
+    <td>org</td>
+    <td>Relationship: Organization</td>
+    <td>A Flask relationship which resolves to the Organization object for org_id</td>
   </tr>
 </table>
 
