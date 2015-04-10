@@ -15,3 +15,5 @@ There is an interesting bug in the SQLAlchemy module when utilizing a Postgres b
 The database used for testing is not a PostgreSQL database. This is because using the Postgres server caused tests to run very slowly; in the initial round of tests the database took over 6 seconds to run 12 tests. Since we are required to serve the results of running the tests on the live site, this was deemed to be an unacceptably long time to wait.
 
 The final solution was to swap the database used by the test-suite to an in-memory SQLite database. This sped the tests up by a factor of 30x.
+
+Tests on the API use the live database instead of in-memory test database due to difficulties with combining unittest, Flask, and Flask-SQLAlchemy.
