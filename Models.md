@@ -8,54 +8,67 @@ Attributes of a character are:
 <table>
   <tr>
     <td>Attribute</td>
+    <td>Type</td>
     <td>Description</td>
   </tr>
   <tr>
     <td>char_id</td>
+    <td>Integer</td>
     <td>The primary key of the character, used as an index by the API</td>
   </tr>
   <tr>
     <td>char_firstname</td>
+    <td>String</td>
     <td>The first name of the character</td>
   </tr>
   <tr>
     <td>char_lastname</td>
+    <td>String</td>
     <td>The last name of the character</td>
   </tr>
   <tr>
     <td>alias</td>
+    <td>String</td>
     <td>Any aliases the character may have.</td>
   </tr>
   <tr>
     <td>gender</td>
+    <td>String</td>
     <td>The gender of the character ("Male" or "Female")</td>
   </tr>
   <tr>
     <td>religion</td>
+    <td>String</td>
     <td>The religion the character is a member of</td>
   </tr>
   <tr>
     <td>status</td>
+    <td>String</td>
     <td>If the character is alive, dead, or is of unknown status.</td>
   </tr>
   <tr>
     <td>description</td>
+    <td>String</td>
     <td>A short blurb about the character describing who they are and what they've done.</td>
   </tr>
   <tr>
     <td>birth_loc</td>
+    <td>Integer</td>
     <td>The location id of the location the character was born at. UNUSED</td>
   </tr>
   <tr>
     <td>death_loc</td>
+    <td>Integer</td>
     <td>The location id of the location the character died at, if any. UNUSED</td>
   </tr>
   <tr>
     <td>first_episode</td>
+    <td>Integer</td>
     <td>The first episode the character appeared in. UNUSED</td>
   </tr>
   <tr>
     <td>last_episode</td>
+    <td>Integer</td>
     <td>The last episode the character appeared in. UNUSED</td>
   </tr>
 </table>
@@ -68,26 +81,32 @@ Attributes of Episode are:
 <table>
   <tr>
     <td>Attribute</td>
+    <td>Type</td>
     <td>Description</td>
   </tr>
   <tr>
     <td>ep_id</td>
+    <td>Integer</td>
     <td>The primary key of the episode table.</td>
   </tr>
   <tr>
     <td>name</td>
+    <td>String</td>
     <td>The name of the episode</td>
   </tr>
   <tr>
     <td>season</td>
+    <td>Integer</td>
     <td>The season number</td>
   </tr>
   <tr>
     <td>episode number</td>
+    <td>Integer</td>
     <td>The episode number inside the season.</td>
   </tr>
   <tr>
     <td>description</td>
+    <td>String</td>
     <td>A short summary of the episode.</td>
   </tr>
 </table>
