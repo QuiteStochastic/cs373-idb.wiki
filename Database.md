@@ -16,4 +16,4 @@ The database used for testing is not a PostgreSQL database. This is because usin
 
 The final solution was to swap the database used by the test-suite to an in-memory SQLite database. This sped the tests up by a factor of 30x.
 
-Tests on the API use the live database instead of in-memory test database due to difficulties with combining unittest, Flask, and Flask-SQLAlchemy.
+<s>Tests on the API use the live database instead of in-memory test database due to difficulties with combining unittest, Flask, and Flask-SQLAlchemy.<s> All tests now use the in-memory database instead of live data; this allows for writing better tests since we can change the contents of the database to test edge cases not present in the live data.
