@@ -51,26 +51,6 @@ Attributes of a character are:
     <td>String</td>
     <td>A short blurb about the character describing who they are and what they've done.</td>
   </tr>
-  <tr>
-    <td>birth_loc</td>
-    <td>Integer</td>
-    <td>The location id of the location the character was born at. UNUSED</td>
-  </tr>
-  <tr>
-    <td>death_loc</td>
-    <td>Integer</td>
-    <td>The location id of the location the character died at, if any. UNUSED</td>
-  </tr>
-  <tr>
-    <td>first_episode</td>
-    <td>Integer</td>
-    <td>The first episode the character appeared in. UNUSED</td>
-  </tr>
-  <tr>
-    <td>last_episode</td>
-    <td>Integer</td>
-    <td>The last episode the character appeared in. UNUSED</td>
-  </tr>
 </table>
 
 ## <a name="Episode"></a>Episode Model
