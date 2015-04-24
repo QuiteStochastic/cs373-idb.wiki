@@ -9,6 +9,7 @@
     * [Membership](/QuiteStochastic/cs373-idb/wiki/models#Membership)
     * [Organization](/QuiteStochastic/cs373-idb/wiki/models#Organization)
 * [API](/QuiteStochastic/cs373-idb/wiki/API)
+    * [API Endpoint](/QuiteStochastic/cs373-idb/wiki/API#/api/characters)
 * [Database](/QuiteStochastic/cs373-idb/wiki/Database)
     * [Production Database](/QuiteStochastic/cs373-idb/wiki/Database#ProductionDb)
     * [Test Database](/QuiteStochastic/cs373-idb/wiki/Database#TestDb)
