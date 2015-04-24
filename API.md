@@ -161,7 +161,7 @@ Serialization is done in Models.py.  Most fields in the json objects are the sam
 	...
 	]
 
-### <a name='EpisodesExample'></a>Episode Listing
+### <a name='EventsExample'></a>Event Listing
 
 	GET
 	/api/events
@@ -178,5 +178,22 @@ Serialization is done in Models.py.  Most fields in the json objects are the sam
 	"event_type" : "Battle",
 	"location_id" : 3,
 	"event_description" : "”},
+	…
+	]
+
+### <a name='EpisodessExample'></a>Episode Listing
+
+	GET
+	/api/episodes
+	Response 200
+        [{"name": "Winter is Coming",
+        "season": 1, 
+        "ep_id": 1, 
+        "episode_number": 1}
+        , 
+        {"name": "The Kingsroad",
+        "season": 1, 
+        "ep_id": 2, 
+        "episode_number": 2},
 	…
 	]
