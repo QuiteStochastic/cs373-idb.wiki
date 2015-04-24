@@ -20,15 +20,33 @@ The initial version of the site ran off of a mock-up of the API on Apiary instea
 
 Current versions of the site provide a live API which can be queried in real-time.
 
-## /api/characters
+### /api/characters
 
 This API endpoint returns a list of all chacters available in the database. The data returned for each character is truncated to remove data which would cause the response to be extremely long.
 
-## /api/characters/{id}
+### /api/characters/{id}
 
 This API endpoint returns a single character with all information for that character. This includes several entries which significantly increase the size of the response.
 
 If the argument is an invalid ID this endpoint returns a 404 response.
+
+### /api/episodes
+
+### /api/episodes/{id}
+
+### /api/events
+
+### /api/events/{id}
+
+### /api/locations
+
+### /api/locations/{id}
+
+### /api/organizations
+
+### /api/organizations/{id}
+
+## /api/search?query={string}
 
 ## Difficulties
 
