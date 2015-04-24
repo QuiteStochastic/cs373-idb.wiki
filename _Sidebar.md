@@ -25,5 +25,6 @@
     * [Grid View](/QuiteStochastic/cs373-idb/wiki/front-end#grid_view)
     * [Table View](/QuiteStochastic/cs373-idb/wiki/front-end#table_view)
     * [Toggle Views](/QuiteStochastic/cs373-idb/wiki/front-end#toggle_views)
+    * [Pythian API](/QuiteStochastic/cs373-idb/wiki/front-end#pythian_api)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
