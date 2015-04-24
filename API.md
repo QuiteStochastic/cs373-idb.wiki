@@ -32,7 +32,13 @@ If the argument is an invalid ID this endpoint returns a 404 response.
 
 ### /api/episodes
 
+This API endpoint returns a list of episodes with truncated information. Since the description of an episode may be arbitrarily long, and there may be many entries in the episodes many-to-many relationships, including these for every single episode would cause the json returned by this endpoint to be extremely large. As such, these entries in the model are not included.
+
 ### /api/episodes/{id}
+
+This API endpoint returns a single episode object which includes all the information stored in the Episode model. All many-to-many relationships are expanded as lists of truncated information.
+
+If the id argument is invalid this endpoint returns a 404 error code.
 
 ### /api/events
 
