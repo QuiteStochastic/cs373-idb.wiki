@@ -11,3 +11,9 @@ Finally, highlighting of the search terms in the search results was rejected bec
 ## Spoiler Toggle
 
 The Game of Thrones universe is rife with deaths. People who are not caught up with the series may want to avoid information that may spoil recent events. We were considering a spoiler toggle, but decided against since practically everything on the site can be considered a spoiler.
+
+## Hodor Easter Egg
+
+An easter egg was planned which would turn all content on the page into hodor. Hodor hodor hodor. Hodor huh. HODOR!
+
+This feature was ultimately discarded since it would not add to our project and again, time was limited. Adding this would have taken time away from work that was required.
