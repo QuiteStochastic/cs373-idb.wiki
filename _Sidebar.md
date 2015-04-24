@@ -22,7 +22,7 @@
     * [Setup](/QuiteStochastic/cs373-idb/wiki/front-end#Setup)
     * [Template Inheritance](/QuiteStochastic/cs373-idb/wiki/front-end#TemplateInheritance)
     * [Routing With Flask](/QuiteStochastic/cs373-idb/wiki/front-end#Routing)
-    * [List Template](/QuiteStochastic/cs373-idb/wiki/front-end#ListTemplate)
+    * [List Template](/QuiteStochastic/cs373-idb/wiki/front-end#PillarTemplate)
     * [Single Item Template](/QuiteStochastic/cs373-idb/wiki/front-end#EntityTemplate)
     * [Grid View](/QuiteStochastic/cs373-idb/wiki/front-end#grid_view)
     * [Table View](/QuiteStochastic/cs373-idb/wiki/front-end#table_view)
