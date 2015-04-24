@@ -14,3 +14,7 @@ Slack is a platform for slick team communication and allows for easy sharing of 
 <table><tr><td>GitHub</td><td><a href="https://github.com/QuiteStochastic/cs373-idb">cs373-idb</a></td></tr></table>
 
 GitHub is a web-based Git repository service. It is primarily being used as version control for the source code and issue tracking for bugs and implementation. Github allows all members to access and modify the source code from any location. The graphical user interface of the website allows other developers to easily view stats and information about the repository, such as programming language written in, commits, changes, issues, and contributors. The API created on Apiary is connected to the GoT Project repository. The project currently only works on the master branch. There is a .gitignore file in the root folder that hides the excess files were produced from compiling the code.
+
+## Travis CI
+
+
