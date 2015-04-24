@@ -15,6 +15,7 @@ Slack is a platform for slick team communication and allows for easy sharing of 
 
 GitHub is a web-based Git repository service. It is primarily being used as version control for the source code and issue tracking for bugs and implementation. Github allows all members to access and modify the source code from any location. The graphical user interface of the website allows other developers to easily view stats and information about the repository, such as programming language written in, commits, changes, issues, and contributors. The API created on Apiary is connected to the GoT Project repository. The project currently only works on the master branch. There is a .gitignore file in the root folder that hides the excess files were produced from compiling the code.
 
-## Travis CI
+## Continuous Integration
+<table><tr><td>Travis CI</td><td><a href="https://travis-ci.org/QuiteStochastic/cs373-idb">cs373-idb</a></td></tr></table>
 
-
+Travis CI is a continuous integration system that links in easily to GitHub.  It automatedly pulls the latest version of the project, builds it in accordance to given specifications, and runs the tests.  Travis CI allows us to know right away if any change was made that broke the build.  Travis CI requires a .travis.yml file in the top level directory to tell it what language to use and how to run the test script.  Additionally, there is a requirements.txt file that tells Travis CI what components it needs to properly build the project.  
