@@ -54,3 +54,5 @@ Clicking on the header for any column sorts it and then rearranges the rows in t
 Two buttons at the top-right of the page enable toggling between the two views. The toggling interaction is produced with some simple JavaScript that appends or removes a 'hide' class between the two views that uses CSS to remove the display of the class. 
 
 ## <a name='pythian_api'></a>Pythian API
+
+For the third phase, we had to exercise another group's API. <a href="http://104.239.139.162/">Team Pythian</a> created an olympic database populated with information on individual athletes, countries, events, and sports. We chose to determine the male and female from each country who held the most medals (regardless of rank). Results were displayed in a sortable table, with the following columns: "Country", "Male Name", "Male Total" (i.e., total number of all medals for that particular male athlete), "Female Name", and "Female Total".
