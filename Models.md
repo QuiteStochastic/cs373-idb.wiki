@@ -1,6 +1,6 @@
 There are four primary models: character, organization, location, and event. There are one-to-one, one-to-many, and many-to-many relationships between these models. Each row in each model can be uniquely referenced by an integer ‘id’ primary key.
 
-![Flask Model/Database UML](http://yuml.me/defb0705)
+![Flask Model/Database UML](http://yuml.me/de038a3c9)
 
 ## <a name="Character"></a>Character Model
 The ‘Character’ model has a many-to-many relationship with every other primary model. Every character can visit many locations, affiliate with many organizations, and participate in many events. These many-to-many relationships are represented by the junction tables ‘Visitor’, ‘Membership’, and ‘Participant’ respectively. The ‘Character’ model further defines two one-to-one relationships with ‘Location’: location of birth and location of death.
