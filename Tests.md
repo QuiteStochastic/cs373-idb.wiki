@@ -7,3 +7,7 @@ The unit tests on the API endpoints check for a 200 response from the server, as
 The unit tests for the search check for a 200 response on the server, that the search returns the correct type of object, that the object is not empty, and finally that the type of search that is being tested has been performed properly and is therefore returning the correct objects expected from the search. 
 
 Tests may be accessed [here](http://valar-morghulis.charuri.me/tests).
+
+Testing prooved to be a difficult thing to do properly. Much of this is noted in the Database section. The final solution to running the tests on the live server is to spawn a new process using the subprocess module and get the standard in and standard out of the process, and serve that as part of the page. This sidesteps the problems with the disjoint databases when running the tests through the live server.
+
+A better solution would be to use the declarative extension for sqlalchemy, however this would require rewriting almost all of our models and routing functions since the procedure to do this is completely different from the standard way of writing a flask+SQLAlchemy application.
