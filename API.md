@@ -180,19 +180,3 @@ Serialization is done in Models.py.  Most fields in the json objects are the sam
 	"event_description" : "”},
 	…
 	]
-
-### <a name='CharactersExamples'></a>Character Listing
-        GET 
-        /api/episodes
-        Response 200
-	[
-        {"name": "Winter is Coming",
-        "season": 1, "ep_id": 1, 
-        "episode_number": 1}
-        ,
-        {"name": "The Kingsroad",
-        "season": 1, 
-        "ep_id": 2, 
-        "episode_number": 2},
-        …
-        ]
