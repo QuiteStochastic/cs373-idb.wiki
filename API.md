@@ -10,6 +10,7 @@ Currently there are API endpoints for listing each of the models, as well as end
 * /api/locations/{id}
 * /api/organizations
 * /api/organizations/{id}
+* /api/search?query={string}
 
 For the endpoints that do not take an id as a further parameter, the server responds with a JSON array with JSON objects representing the models. The data in these objects is truncated to fields which are stored directly in the model itself.
 
@@ -17,9 +18,17 @@ For the API endpoints which take an id argument, the data is returned as a JSON 
 
 The initial version of the site ran off of a mock-up of the API on Apiary instead of the server the website was hosted on. The apiary mock up of the API can be accessed programmatically by sending requests to http://private-e1914-valarmorghulis.apiary-mock.com
 
-Future plans are to add arguments to the endpoints which provide listings to allow for querying based on any information stored in the pillar being listed. For instance, it would be possible to get a listing of all members of the Lannister organization who are male by visiting a URL like:
+Current versions of the site provide a live API which can be queried in real-time.
 
-    /api/characters?member_of='Lannister'&gender='Male'
+## /api/characters
+
+This API endpoint returns a list of all chacters available in the database. The data returned for each character is truncated to remove data which would cause the response to be extremely long.
+
+## /api/characters/{id}
+
+This API endpoint returns a single character with all information for that character. This includes several entries which significantly increase the size of the response.
+
+If the argument is an invalid ID this endpoint returns a 404 response.
 
 ## Difficulties
 
