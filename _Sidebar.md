@@ -30,3 +30,4 @@
     * [Pythian API](/QuiteStochastic/cs373-idb/wiki/front-end#pythian_api)
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
+* [Planned Features](/QuiteStochastic/cs373-idb/wiki/features)
