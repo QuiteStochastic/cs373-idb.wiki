@@ -300,3 +300,63 @@ The ‘Organization’ model shares a many-to-many relationship with the ‘Even
 ## Junction Tables
 
 The junction tables are defined in Model.py as Flask tables. These tables participate in relationships between the main models through the Flask Relationship class's secondary attribute.
+
+### Participant
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Type</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>char_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to the Character table</td>
+  </tr>
+  <tr>
+    <td>event_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to the Event table</td>
+  </tr>
+</table>
+The participant table joins the character and event tables.
+
+### Party
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Type</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>org_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to the Organization table</td>
+  </tr>
+  <tr>
+    <td>event_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to the Event table</td>
+  </tr>
+</table>
+The party table joins the organization and event tables.
+
+### Visitor
+<table>
+  <tr>
+    <td>Attribute</td>
+    <td>Type</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>char_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to the Character table</td>
+  </tr>
+  <tr>
+    <td>loc_id</td>
+    <td>Integer</td>
+    <td>Foreign Key to the Location table</td>
+  </tr>
+</table>
+The visitor table joins the location and event tables.
