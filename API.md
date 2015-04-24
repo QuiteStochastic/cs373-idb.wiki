@@ -22,7 +22,7 @@ Current versions of the site provide a live API which can be queried in real-tim
 
 ### /api/characters
 
-This API endpoint returns a list of all chacters available in the database. The data returned for each character is truncated to remove data which would cause the response to be extremely long.
+This API endpoint returns a list of characters with truncated information. Since the description of a character may be arbitrarily long, and there may be many entries in the characters many-to-many relationships, including these for every single character would cause the json returned by this endpoint to be extremely large. As such, these entries in the model are not included.
 
 ### /api/characters/{id}
 
@@ -42,17 +42,52 @@ If the id argument is invalid this endpoint returns a 404 error code.
 
 ### /api/events
 
+This API endpoint returns a list of events with truncated information. Since the description of an event may be arbitrarily long, and there may be many entries in the events many-to-many relationships, including these for every single event would cause the json returned by this endpoint to be extremely large. As such, these entries in the model are not included.
+
 ### /api/events/{id}
+
+This API endpoint returns a single event object which includes all the information stored in the Event model. All many-to-many relationships are expanded as lists of truncated information.
+
+If the id argument is invalid this endpoint returns a 404 error code.
 
 ### /api/locations
 
+This API endpoint returns a list of locations with truncated information. Since the description of a location may be arbitrarily long, and there may be many entries in the locations many-to-many relationships, including these for every single location would cause the json returned by this endpoint to be extremely large. As such, these entries in the model are not included.
+
 ### /api/locations/{id}
+
+This API endpoint returns a single location object which includes all the information stored in the Location model. All many-to-many relationships are expanded as lists of truncated information.
+
+If the id argument is invalid this endpoint returns a 404 error code.
 
 ### /api/organizations
 
+This API endpoint returns a list of organizations with truncated information. Since the description of an organization may be arbitrarily long, and there may be many entries in the organizations many-to-many relationships, including these for every single organization would cause the json returned by this endpoint to be extremely large. As such, these entries in the model are not included.
+
 ### /api/organizations/{id}
 
-## /api/search?query={string}
+This API endpoint returns a single organization object which includes all the information stored in the Organization model. All many-to-many relationships are expanded as lists of truncated information.
+
+If the id argument is invalid this endpoint returns a 404 error code.
+
+### /api/search?query={string}
+
+This API endpoint returns a list of all pages which match the search term in some way. The results are returned as an object with three properties; resultCount, results and searchterm. The resultCount property is an integer which is the number of results in the list of results. The searchterm is the exact string used for the query. The results property is a list of results ordered by relevance.
+
+The relevance of the search terms is defined by the ordering:
+* Exact Name Match
+* Fuzzy Name Match
+* AND Name Match
+* Fuzzy Description Match
+* AND Description Match
+* OR Name Match
+* OR Description Match
+
+This means that all items whos name matchs the search term exactly show up first in semi-arbitrary order. After that, any items whos name fuzzily matches the search term, and so on. In this context, a fuzzy match is defined as the SQL operations:
+
+`LIKE "%"+searchterm+"%"`
+
+The AND matches are matches for which every single term shows up somewhere in the searched column, and the OR matches only stipulate that some of the terms show up.
 
 ## Difficulties
 
