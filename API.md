@@ -20,7 +20,7 @@ The initial version of the site ran off of a mock-up of the API on Apiary instea
 
 Current versions of the site provide a live API which can be queried in real-time.
 
-### /api/characters
+### <a name='Endpoints'></a>/api/characters
 
 This API endpoint returns a list of characters with truncated information. Since the description of a character may be arbitrarily long, and there may be many entries in the characters many-to-many relationships, including these for every single character would cause the json returned by this endpoint to be extremely large. As such, these entries in the model are not included.
 
@@ -70,7 +70,7 @@ This API endpoint returns a single organization object which includes all the in
 
 If the id argument is invalid this endpoint returns a 404 error code.
 
-### /api/search?query={string}
+### <a name='Search'></a>/api/search?query={string}
 
 This API endpoint returns a list of all pages which match the search term in some way. The results are returned as an object with three properties; resultCount, results and searchterm. The resultCount property is an integer which is the number of results in the list of results. The searchterm is the exact string used for the query. The results property is a list of results ordered by relevance.
 
@@ -89,13 +89,13 @@ This means that all items whos name matchs the search term exactly show up first
 
 The AND matches are matches for which every single term shows up somewhere in the searched column, and the OR matches only stipulate that some of the terms show up.
 
-## Difficulties
+## <a name='Difficulties'></a>Difficulties
 
 Because we are aiming to provide an API that can be accessed by outside servers, the API endpoints needed to be marked in some way to allow for cross site requests. Flask does not natively support this, so an additional module was added to the project called Flask-Cors. Flask-Cors allows marking individual routing functions with a simple decorator which does exactly what we need.
 
 Unfortunately, there is a bug in the current Werkzeug module for python3. When using certain extensions Werkzeug would cause unrelated errors about missing modules that were not being used. For example, the first such error was that were were missing TKinter, which is a GUI platform based on GTK. The solution for this problem was to install another module, watchdog.
 
-## Serialization
+## <a name='Serialization'></a>Serialization
 
 Serialization is done in Models.py.  Most fields in the json objects are the same as columns in the database, and so it is an easy matter to access.  Each model has a serialize method some of which allow for a briefer version of the data, for use in relationship data.  More complex many to many relationships are serialized by calling the model's serialization method with brief=True.  
 
