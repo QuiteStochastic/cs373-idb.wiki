@@ -35,9 +35,14 @@ The functions in ‘FlaskApp.py’ are responsible for generating and then servi
 
 The char_id is an integer that corresponds to a primary key in the active model and is used to correctly index into a JSON object obtained from an API GET request. Note that the JSON response begins indexing at 0 while char_id begins at 1. To adjust for this discrepancy, the char_id is decremented by one prior to any interaction with the JSON object. 
 
+## <a name='PillarTemplate'></a>List Template
 Each model or pillar has its own template (e.g., ‘characters.html’) where entities are displayed in either a grid or table view, both of which are explained in more detail later. Both views are populated through JavaScript, where any pre-rendered elements are referenced via the DOM with the getElementById() method. 
 
 First, an AJAX request is made to the API to fetch the appropriate entities. We then iterate over the resulting JSON object and grab the attributes we want to display. Subsequent HTML elements are created dynamically with JavaScript methods such as createElement(), createTextNode(), and setAttribute(). These elements are then appended to the document with appendChild(). Resulting URLs are dynamic (e.g., ‘characters/2’) and the elements on this next page are populated based off of the integer argument ‘id’. 
+
+## <a name='EntityTemplate'></a>Single Item Template
+
+Single items are displayed with their corresponding image, some attributes, and a description. There are also several lists at the bottom representing an entity's one-to-many or many-to-many relationships with entities from other pillars. All of these elements are made linkable and populated with JavaScript.
 
 ## <a name='grid_view'></a>Grid View
 
