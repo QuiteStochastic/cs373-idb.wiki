@@ -2,6 +2,8 @@ SQLAlchemy currently takes our Flask models and uses them to create tabled datab
 
 There are two databases utilized by this project, the production database and the testing database. The rationale behind this split is that the tests should manipulate the data in the database without perturbing the data the live site uses.
 
+It used to be that the test database was only used when the tests were run standalone, though that has now changed; the live server will utilize both databases.
+
 # <a name='ProductionDb'></a>Production Database
 
 The database used by the live site is a PostgreSQL database named housedowning. The structure of this database is created by the flask plugin for SQLAlchemy utilizing the database models provided in the Models.py file. This database is where we persist the content for the site.
