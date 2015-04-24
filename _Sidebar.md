@@ -13,6 +13,7 @@
     * [Search](/QuiteStochastic/cs373-idb/wiki/API#Search)
     * [Difficulties](/QuiteStochastic/cs373-idb/wiki/API#Difficulties)
     * [Serialization](/QuiteStochastic/cs373-idb/wiki/API#Serialization)
+    * [Examples](/QuiteStochastic/cs373-idb/wiki/API#Examples)
 * [Database](/QuiteStochastic/cs373-idb/wiki/Database)
     * [Production Database](/QuiteStochastic/cs373-idb/wiki/Database#ProductionDb)
     * [Test Database](/QuiteStochastic/cs373-idb/wiki/Database#TestDb)
