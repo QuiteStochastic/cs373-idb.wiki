@@ -5,7 +5,7 @@ The purpose of this website is to create and display a structured representation
 
 # <a name='members'></a>Group Members
 * Charlina Hung (Front-end)
-* Mallory Koai (Front-end)
+* Mallory Koai (Front-end, Group Leader #3)
 * Oliver Lee (Back-end, API, Group Leader #1)
 * Ariel Sibille (Back-end, Testing, Group Leader #2)
 * Troy Varney (Back-end, API, Testing)
