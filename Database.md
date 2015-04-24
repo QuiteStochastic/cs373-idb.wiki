@@ -16,6 +16,6 @@ The database used for testing is not a PostgreSQL database. This is because usin
 
 The final solution was to swap the database used by the test-suite to an in-memory SQLite database. This sped the tests up by a factor of 30x. Ideally this would not be needed, however postgresql does not provide a memory-only temporary database.
 
-<s>Tests on the API use the live database instead of in-memory test database due to difficulties with combining unittest, Flask, and Flask-SQLAlchemy.</s>
+Tests on the API used to use the live database instead of in-memory test database due to difficulties with combining unittest, Flask, and Flask-SQLAlchemy. The problem lies in the SQLAlchemy wrapper for flask not directly supporting placing models in multiple databases in a single application. Further, routing in flask must be done with a Flask instance. So, since the routing methods are linked to the Flask application and the flask application doesn't support placing models in multiple databases, testing through the website requires.
 
-All tests now use the in-memory database instead of live data; this allows for writing better tests since we can change the contents of the database to test edge cases not present in the live data.
+This was fixed by spawning a subprocess each time the tests are run on the server and capturing it's output. This allowed a new flask instance to spin up, create it's standalone database, run the tests, and tear itself down without effecting the live server. This is probably a good example of a HACK.
