@@ -52,3 +52,5 @@ Clicking on the header for any column sorts it and then rearranges the rows in t
 ## <a name='toggle_views'></a>Toggle Views
 
 Two buttons at the top-right of the page enable toggling between the two views. The toggling interaction is produced with some simple JavaScript that appends or removes a 'hide' class between the two views that uses CSS to remove the display of the class. 
+
+## <a name='pythian_api'></a>Pythian API
