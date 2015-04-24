@@ -27,7 +27,7 @@ The purpose of this website is to create and display a structured representation
 * UTEID: ol2288
 * email: oliver.lee at utexas.edu
 * Bio: Senior undergraduate, double major in Computer Science and Philosophy.
-* Responsibilities: Back-End, Phase 1 Leader, Rackspace Setup and Management, RESTful API design, Data Collection, Unit Testing.
+* Responsibilities: Back-End, Rackspace Setup and Management, RESTful API design, Data Collection, Unit Testing.
 * 11 resolved issues / 7 unit tests
 
 ## Ariel Sibille
@@ -36,7 +36,7 @@ The purpose of this website is to create and display a structured representation
 * UTEID: as53547
 * email: arielsibille at gmail.com
 * Bio: Likes Dogs.
-* Responsibilities: Back-End, Phase 2 Leader, Rackspace, Apiary, PostgreSQL, DMD design, Data Collection and Migration to Database.
+* Responsibilities: Back-End, Rackspace, Apiary, PostgreSQL, DMD design, Data Collection and Migration to Database.
 * 11 resolved issues / 7 unit tests
 
 ## Troy Varney
