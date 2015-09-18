@@ -31,3 +31,4 @@
 * [Tests](/QuiteStochastic/cs373-idb/wiki/tests)
 * [Tools](/QuiteStochastic/cs373-idb/wiki/tools)
 * [Planned Features](/QuiteStochastic/cs373-idb/wiki/Planned-Features)
+* [Installation](/QuiteStochastic/cs373-idb/wiki/Installing)
