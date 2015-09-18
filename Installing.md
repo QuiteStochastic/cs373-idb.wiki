@@ -9,9 +9,13 @@
 
 2) Bring up the database
 
-`psql -U webapp -d housedowning -h 127.0.0.1 -W`
+2.1) `psql -U webapp -d housedowning -h 127.0.0.1 -W`
 
 Set the passwords as "gotswe"
+
+2.2) Insert the data
+
+`sudo -u postgres psql -d housedowning -a -f ./raw_data/copy.sql`
 
 3) run the app with
 
