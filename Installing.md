@@ -34,10 +34,10 @@ From now on, you can manually access the db with:
 
 Then control-c to kill out of the server.
 
-### 2.4. Insert the data
+### 2.4. Insert data into DB
 
 `sudo -u postgres psql -d housedowning -a -f ./raw_data/copy.sql`
 
-# 3. run the app with
+# 3. Run the app
 
 `python3 app.py`
