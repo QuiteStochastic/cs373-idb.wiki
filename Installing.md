@@ -11,7 +11,7 @@
 
 2.1) install postgres with
 
-`sudo apt-get install postgresql'
+`sudo apt-get install postgresql`
 
 2.2) create the housedowning database
 
