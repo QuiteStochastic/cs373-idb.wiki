@@ -1,6 +1,6 @@
 1) Install the necessary software
 
-1.1) First install python3
+1.1) First install python3 and python3-pip
 
 1.2) run:
 
@@ -16,6 +16,8 @@
 2.2) create the housedowning database
 
 `sudo -u createdb housedowning`
+
+`psql -U webapp -d housedowning -h 127.0.0.1 -W`
 
 2.3) create the tables
 
