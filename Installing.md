@@ -4,16 +4,22 @@
 
 1.2) run:
 
-`pip3 install -r requirements.txt`
+`sudo pip3 install -r requirements.txt`
 
 
 2) Bring up the database
 
-2.1) `psql -U webapp -d housedowning -h 127.0.0.1 -W`
+2.1) install postgres with
 
-Set the passwords as "gotswe"
+`sudo apt-get install postgresql'
 
-2.2) Insert the data
+2.2) create the housedowning database
+
+`sudo -u createdb housedowning`
+
+2.3) create the tables
+
+2.4) Insert the data
 
 `sudo -u postgres psql -d housedowning -a -f ./raw_data/copy.sql`
 
