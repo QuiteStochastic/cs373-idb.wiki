@@ -2,7 +2,7 @@
 
 ### 1.1. First install python3 and python3-pip
 
-sudo apt-get install python3-pip
+`sudo apt-get install python3-pip`
 
 ### 1.2. Install the app's requirements:
 
