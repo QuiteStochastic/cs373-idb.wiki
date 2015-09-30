@@ -1,3 +1,10 @@
+
+----------------------
+
+----------------------
+
+--------------
+
 # 1. Install the necessary software
 
 ### 1.1. First install python3 and python3-pip
