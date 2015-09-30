@@ -10,7 +10,7 @@ This guide assumes you have git cloned or pulled the latest changes onto your ow
 
 # 1. Install Docker and Docker Compose
 
-## 1.1. Install Docker
+### 1.1. Install Docker
 
 Instructions are here: https://docs.docker.com/installation/ubuntulinux/
 
@@ -22,7 +22,7 @@ Basically:
 
 Exit and log back in.  optionally run `docker run hello-world` to make sure it works
 
-## 1.2. Install Docker Compose
+### 1.2. Install Docker Compose
 
 Instructions are here: https://docs.docker.com/compose/install/
 
