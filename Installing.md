@@ -6,7 +6,7 @@ This guide assumes you have git cloned or pulled the latest changes onto your ow
 
 --------------
 
-# Installation with docker
+# Installation with docker (recommended)
 
 # 1. Install Docker and Docker Compose
 
