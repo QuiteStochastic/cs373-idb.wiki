@@ -30,8 +30,6 @@ Basically:
 
     echo 'curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose' | sudo bash
 
-<!---your comment goes here and here-->
-
 Except of course, replace "VERSION_NUM" with an actual version number.  Go to the above link to see what is the latest version.
 
 `sudo chmod +x /usr/local/bin/docker-compose`
