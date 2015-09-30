@@ -20,7 +20,7 @@ Basically:
 
 `sudo usermod -aG docker ubuntu` (or whatever your username is instead of "ubuntu")
 
-exit and log back in.  optionally run `docker run hello-world` to make sure it works
+Exit and log back in.  optionally run `docker run hello-world` to make sure it works
 
 ## 1.2. Install Docker Compose
 
@@ -28,7 +28,9 @@ Instructions are here: https://docs.docker.com/compose/install/
 
 Basically:
 
-`echo 'curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose' | sudo bash`
+`echo 'curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-\`uname -s\`-\`uname -m\` > /usr/local/bin/docker-compose' | sudo bash`
+
+<!---your comment goes here and here-->
 
 Except of course, replace "VERSION_NUM" with an actual version number.  Go to the above link to see what is the latest version.
 
