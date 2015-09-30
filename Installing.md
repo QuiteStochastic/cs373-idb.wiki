@@ -28,7 +28,7 @@ Instructions are here: https://docs.docker.com/compose/install/
 
 Basically:
 
-`echo 'curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-\`uname -s\`-\`uname -m\` > /usr/local/bin/docker-compose' | sudo bash`
+`echo 'curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-``uname -s``-``uname -m`` > /usr/local/bin/docker-compose' | sudo bash`
 
 <!---your comment goes here and here-->
 
