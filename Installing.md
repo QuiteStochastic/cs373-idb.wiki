@@ -1,9 +1,62 @@
+This guide assumes you have git cloned or pulled the latest changes onto your own system.
 
 ----------------------
 
 ----------------------
 
 --------------
+
+# Installation with docker
+
+# 1. Install Docker and Docker Compose
+
+## 1.1. Install Docker
+
+Instructions are here:
+
+https://docs.docker.com/installation/ubuntulinux/
+
+Basically:
+
+`curl -sSL https://get.docker.com/ | sh`
+
+`sudo usermod -aG docker ubuntu` (or whatever your username is instead of "ubuntu")
+
+exit and log back in.  optionally run the following to make sure it works:
+
+`docker run hello-world`
+
+## 1.2. Install Docker Compose
+
+Instructions are here:
+
+https://docs.docker.com/compose/install/
+
+Basically:
+
+`echo 'curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose' | sudo bash`
+
+Except of course, replace "VERSION_NUM" with an actual version number.  Go to the above link to see what is the latest version.
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+Optionally run the following to make sure it works:
+
+`docker-compose --version`
+
+# 2. Bring it all up.
+
+Go into cs373-idb directory and run:
+
+`docker-compose up`
+
+----------------------
+
+----------------------
+
+--------------
+
+# Installation without docker
 
 # 1. Install the necessary software
 
