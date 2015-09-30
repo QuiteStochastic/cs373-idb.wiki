@@ -1,10 +1,7 @@
 This guide assumes you have git cloned or pulled the latest changes onto your own system.
 
 ----------------------
-
 ----------------------
-
---------------
 
 # Installation with docker (recommended)
 
