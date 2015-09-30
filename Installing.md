@@ -12,9 +12,7 @@ This guide assumes you have git cloned or pulled the latest changes onto your ow
 
 ## 1.1. Install Docker
 
-Instructions are here:
-
-https://docs.docker.com/installation/ubuntulinux/
+Instructions are here: https://docs.docker.com/installation/ubuntulinux/
 
 Basically:
 
@@ -22,15 +20,11 @@ Basically:
 
 `sudo usermod -aG docker ubuntu` (or whatever your username is instead of "ubuntu")
 
-exit and log back in.  optionally run the following to make sure it works:
-
-`docker run hello-world`
+exit and log back in.  optionally run `docker run hello-world` to make sure it works
 
 ## 1.2. Install Docker Compose
 
-Instructions are here:
-
-https://docs.docker.com/compose/install/
+Instructions are here: https://docs.docker.com/compose/install/
 
 Basically:
 
@@ -40,9 +34,7 @@ Except of course, replace "VERSION_NUM" with an actual version number.  Go to th
 
 `sudo chmod +x /usr/local/bin/docker-compose`
 
-Optionally run the following to make sure it works:
-
-`docker-compose --version`
+Optionally run `docker-compose --version` to make sure it works:
 
 # 2. Bring it all up.
 
@@ -97,6 +89,8 @@ Then control-c to kill out of the server.
 ### 2.4. Insert data into DB
 
 `sudo -u postgres psql -d housedowning -a -f ./raw_data/copy.sql`
+
+NOTE: copy.sql needs to use absolute paths.  Because of this, one needs to go into copy.sql and replace the existing absolute paths with the absolute paths on your own machine, which is almost guaranteed to be different.  It will work with docker without any changes, but most likely will not work on your own machine.
 
 # 3. Run the app
 
