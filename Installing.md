@@ -37,7 +37,11 @@ Optionally run `docker-compose --version` to make sure it works:
 
 Go into cs373-idb directory and run:
 
-`docker-compose up`
+`docker-compose up -d`
+
+The "-d" runs it in daemon mode, so you will not receive output from the server, also the containers that docker-compose brings up (the server itself and the database) will stay up even after you close out of the shell, which running in background does not do indefinitely.  Without the "-d" flag, the server will run in your terminal, and you can kill it with cntrl-c.
+
+If you run it with "-d" and you want to kill it latter, use "docker ps" to list all the running docker containers, and find the two containers that docker-compose brought up.  One should be called something like "cs373idb_postgres_1" while the other called "cs373idb_web_1".  "docker ps" will tell you what the container ids are.  Then use "docker kill <container id>" on both of them.  
 
 ----------------------
 
